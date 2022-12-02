@@ -1,1 +1,0 @@
-Welcome to the advent-of-code-2022 wiki! Documented here are the puzzles for each day of 2022's Advent of Code!
